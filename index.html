@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CVBooster</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>CVBooster — Enhance & Restructure Your CV</h1>
+<form id="cvForm">
+<textarea id="textInput" placeholder="Paste your CV here"></textarea>
+<br>— OR —<br>
+<input type="file" id="fileInput" accept=".pdf,.docx">
+<br>
+<input type="email" id="emailInput" placeholder="Your email (optional)">
+<br>
+<button type="submit" id="submitBtn">Enhance CV (Free test mode - runs OpenAI)</button>
+<button type="button" id="payBtn">Pay & Enhance (Stripe Checkout)</button>
+</form>
+<h2>Result</h2>
+<pre id="output"></pre>
+<script src="script.js"></script>
+</body>
+</html>
